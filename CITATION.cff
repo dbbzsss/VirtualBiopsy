@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use VirtualBiopsy in your research, please cite it using the metadata below."
+title: "VirtualBiopsy: Geometry-only multi-core spatial sampling optimization and biomarker robustness auditing for spatial transcriptomics"
+version: 1.0.0
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/dbbzsss/VirtualBiopsy"
+authors:
+  - name: "VirtualBiopsy Authors"
+    alias: "dbbzsss"
+keywords:
+  - spatial transcriptomics
+  - Visium
+  - biopsy
+  - sampling optimization
+  - biomarkers
+  - computational pathology

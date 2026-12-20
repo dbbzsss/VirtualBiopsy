@@ -1,0 +1,5 @@
+Workflow,Use_Case,Input_Regime,vs_Random_MSE,vs_MaxCov_MSE,Planning_Yield,Target_RNA_Required,CPU_Wall_Time_2Threads,Evidence_Status
+3-core VB-0.5R,Biobank / FFPE multi-core punching & spatial ROI layout,"Whole-section tissue mask; Area >= 15 mm^2, Edge < 40%",-23.6% (n=44),-10.1% (n=44),"32.8% (high-yield region mean, n=33/59)",No,9.6-14.2 s/section (no GPU),Evaluated in external datasets
+2-core VB-0.5R or Strip,"Small, irregular or fragmented tissue sections",Whole-section mask; Area < 15 mm^2 or Edge >= 40%,-25.0% (n=45),-3.7% (n=45),"38.4% (pooled 2-core, 59 sections)",No,9.6-14.2 s/section (no GPU),Boundary
+Biomarker Robustness Audit,Pre-deployment evaluation of fixed gene signatures (SIR & rank reversal),Reference Visium cohort + fixed signature weights,N/A (auditing task),N/A (auditing task),100% of reference cohort,Reference cohort only,< 5 s/section,Evaluated in external datasets
+In Vivo Preoperative Core Biopsy,Preoperative image-guided biopsy without resected tissue mask,CT / ultrasound only (no whole-section boundary),N/A,N/A,N/A,No tissue mask,N/A,Out of scope (future H&E / CT extensions)

@@ -1,0 +1,11 @@
+Accession,GEO_URL,Cancer_Type,Short_Label,Modality,Study_Role,Whole_Sections,Patients_or_Units,Notes
+GSE307534,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE307534,LUAD,Peng,10x Visium whole section,Development,26,25,Registered public patient IDs
+GSE273378,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE273378,LUAD,Steiner,10x Visium whole section,Development,14,12,Registered public patient IDs
+GSE316274,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE316274,LUAD,CMC,10x Visium whole section,Development,12,12,Proxy patient IDs (10-12 units across analysis stages)
+GSE210616,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE210616,TNBC,TNBC,10x Visium whole section,Development,43,22,Registered public patient IDs
+GSE283052,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE283052,CRC,CRC,10x Visium whole section,Development,12,12,Registered public patient IDs
+GSE278936,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE278936,Prostate,Prostate,10x Visium whole section,Development,17,17,Registered public patient IDs
+GSE268014,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE268014,HNSCC,HNSCC,10x Visium whole section,Independent External Validation,26,26,25 evaluable in primary 2+3-core comparison
+GSE270678,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE270678,Gastric,Gastric,10x Visium whole section,Independent External Validation,33,19,19 evaluable in primary 2+3-core comparison
+GSE298714,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE298714,LUAD,LUAD clinical pairs,Bulk RNA-seq paired biopsy and resection,Clinical Concordance,24,12,"8 core needle, 2 forceps, 1 FNA, 1 unknown; Fig. S1"
+GSE72220,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE72220,Prostate,Prostate clinical pairs,Matched core biopsy and radical prostatectomy,Clinical Concordance,48,24,Clinical motivation benchmark in Fig. 1C
