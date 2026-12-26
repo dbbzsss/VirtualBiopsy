@@ -1,0 +1,14 @@
+{
+  "model_id": "owkin/phikon-v2",
+  "model_sha": "2ae989a9c40cffaa27f0a6cb29cc94d1d6f9a5fd",
+  "architecture": "Dinov2Model (ViT-L/16, 24 layers, hidden=1024)",
+  "n_params": 303351808,
+  "scales_um": [
+    200,
+    400
+  ],
+  "patch_size_px": 224,
+  "color_texture_dim": 24,
+  "n_embedded": 183,
+  "rna_accessed": false
+}

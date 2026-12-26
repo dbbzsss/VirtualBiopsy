@@ -1,11 +1,12 @@
-Cohort_Role,Accession,Cancer_Type,Short_Label,Modality,Whole_Sections,Layers,Patients_or_Proxies,Evaluable_Primary_2plus3,Notes
-Development (Spatial Visium),GSE210616,TNBC,TNBC,10x Visium whole section,43,43,22,Benchmark subset,Registered public patient IDs
-Development (Spatial Visium),GSE273378,LUAD,Steiner,10x Visium whole section,14,28,12,Benchmark subset,Registered public patient IDs
-Development (Spatial Visium),GSE278936,Prostate,Prostate,10x Visium whole section,17,17,17,Benchmark subset,Registered public patient IDs
-Development (Spatial Visium),GSE283052,CRC,CRC,10x Visium whole section,12,12,12,Benchmark subset,Registered public patient IDs
-Development (Spatial Visium),GSE307534,LUAD,Peng,10x Visium whole section,26,26,25,Benchmark subset,Registered public patient IDs
-Development (Spatial Visium),GSE316274,LUAD,CMC,10x Visium whole section,12,12,12,Benchmark subset,Proxy patient IDs (10-12 units across analysis stages)
-Independent External Validation (Spatial Visium),GSE268014,HNSCC,HNSCC,10x Visium whole section,26,26,26,25,VB-0.5R vs Max-Cov -7.2% (17/25 improved)
-Independent External Validation (Spatial Visium),GSE270678,Gastric,Gastric,10x Visium whole section,33,33,19,19,VB-0.5R vs Max-Cov -4.5% (14/19 improved)
-Clinical Concordance (Paired Biopsy-Resection),GSE298714,LUAD,LUAD clinical pairs,Bulk RNA-seq paired biopsy & resection,24,24,12,12,"8 core needle, 2 forceps, 1 FNA, 1 unknown; Fig. S1"
-Clinical Concordance (Paired Biopsy-Resection),GSE72220,Prostate,Prostate clinical pairs,Matched core biopsy & radical prostatectomy,48,48,24,24,Clinical motivation benchmark in Figure 1C
+Cohort_Role,Accession,Cancer_Type,Short_Label,Modality,Whole_Sections,Patients_or_Units,Evaluable_Primary_2plus3,Notes
+Development (Spatial Visium),GSE210616,TNBC,TNBC,10x Visium whole section,43,22,21,Registered public patient IDs
+Development (Spatial Visium),GSE273378,LUAD,Steiner,10x Visium whole section,14,12,12,Registered public patient IDs
+Development (Spatial Visium),GSE278936,Prostate,Prostate,10x Visium whole section,17,17,16,Registered public patient IDs
+Development (Spatial Visium),GSE283052,CRC,CRC,10x Visium whole section,12,12,12,Registered public patient IDs
+Development (Spatial Visium),GSE307534,LUAD,Peng,10x Visium whole section,26,25,25,Registered public patient IDs
+Development (Spatial Visium),GSE316274,LUAD,CMC,10x Visium whole section,12,12*,7,Proxy patient IDs (10-12 units across stages)
+External Validation (Spatial Visium),GSE268014,HNSCC,HNSCC,10x Visium whole section,26,26,25,VB-Hist vs MC -16.2%; VB-Geom vs MC -7.2%
+External Validation (Spatial Visium),GSE270678,Gastric,Gastric,10x Visium whole section,33,19,19,VB-Hist vs MC -14.6%; VB-Geom vs MC -4.5%
+Clinical Concordance (Paired Bulk),GSE298714,LUAD,LUAD clinical pairs,Bulk RNA-seq paired biopsy & resection,24,12,12,"8 core needle, 2 forceps, 1 FNA, 1 unknown"
+Clinical Concordance (Paired Bulk),GSE72220,Prostate,Prostate clinical pairs,Matched core biopsy & radical prostatectomy,48,24,24,Affymetrix GPL5175 microarray
+Survival Simulation (Primary Bulk),TCGA-LUAD,LUAD,TCGA-LUAD,STAR-Counts RNA-seq + TCGA-CDR survival,517,517,504 OS / 390 Stage I-II,Empirical error propagation & Schoenfeld power

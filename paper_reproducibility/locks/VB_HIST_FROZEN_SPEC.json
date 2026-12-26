@@ -1,0 +1,18 @@
+{
+  "locked_before_external_validation": true,
+  "selection_criterion": "lowest patient-equal-weighted pooled (2-core + 3-core equal-weighted) 49-Hallmark standardized MSE across 6 development cohorts",
+  "winner_name": "VB-Hist_ms_raw_a0.75",
+  "scale": "ms",
+  "pca_dim": null,
+  "mode": "add",
+  "alpha": 0.75,
+  "fm_model_id": "owkin/phikon-v2",
+  "fm_model_sha": "2ae989a9c40cffaa27f0a6cb29cc94d1d6f9a5fd",
+  "kernel_family": "exponential_median_heuristic",
+  "geom_ell_rule": "0.5 * area_equivalent_radius_R",
+  "pool_norm": "robust_median_iqr_zscore",
+  "dev_mse_pool23": 0.149269,
+  "dev_mse_vb05r_pool23": 0.168579,
+  "dev_mse_maxcov_pool23": 0.186169,
+  "external_cohorts_accessed": false
+}

@@ -1,5 +1,6 @@
-Workflow,Use_Case,Input_Regime,vs_Random_MSE,vs_MaxCov_MSE,Planning_Yield,Target_RNA_Required,CPU_Wall_Time_2Threads,Evidence_Status
-3-core VB-0.5R,Biobank / FFPE multi-core punching & spatial ROI layout,"Whole-section tissue mask; Area >= 15 mm^2, Edge < 40%",-23.6% (n=44),-10.1% (n=44),"32.8% (high-yield region mean, n=33/59)",No,9.6-14.2 s/section (no GPU),Evaluated in external datasets
-2-core VB-0.5R or Strip,"Small, irregular or fragmented tissue sections",Whole-section mask; Area < 15 mm^2 or Edge >= 40%,-25.0% (n=45),-3.7% (n=45),"38.4% (pooled 2-core, 59 sections)",No,9.6-14.2 s/section (no GPU),Boundary
-Biomarker Robustness Audit,Pre-deployment evaluation of fixed gene signatures (SIR & rank reversal),Reference Visium cohort + fixed signature weights,N/A (auditing task),N/A (auditing task),100% of reference cohort,Reference cohort only,< 5 s/section,Evaluated in external datasets
-In Vivo Preoperative Core Biopsy,Preoperative image-guided biopsy without resected tissue mask,CT / ultrasound only (no whole-section boundary),N/A,N/A,N/A,No tissue mask,N/A,Out of scope (future H&E / CT extensions)
+Workflow,Primary_Use_Case,Input_Regime,vs_Random_MSE,vs_MaxCov_MSE,vs_VBGeom_MSE,Target_RNA_Required,Compute_Footprint,Evidence_Status
+"VB-Hist (Phikon-v2, 2+3-core)","FFPE / biobank multi-core punching, TMA & ROI planning",Whole-section mask + paired H&E image,-31.9% (n=44),-15.9% (n=44),-9.95% (n=44),No,GPU / CPU (frozen encoder),Evaluated in external cohorts
+3-core VB-Geom,Mask-only multi-core layout & spatial ROI planning,"Whole-section mask; Area >= 15 mm^2, Edge < 40%",-23.6% (3c n=44),-10.1% (3c n=44),Reference,No,9.6-14.2 s/section (2 CPU threads),Evaluated in external cohorts
+2-core VB-Geom or Strip,"Small, irregular, or fragmented tissue sections",Whole-section mask; Area < 15 mm^2 or Edge >= 40%,-25.0% (2c n=45),-3.7% (2c n=45),Reference,No,9.6-14.2 s/section (2 CPU threads),Boundary
+Signature Stability Audit,"SIR, flip-rate & power evaluation of fixed panels",Reference Visium cohort + fixed signature weights,N/A,N/A,N/A,Reference cohort only,< 5 s/section (CPU),Evaluated in external cohorts
+In Vivo Preoperative Biopsy,Image-guided clinical biopsy without whole-section mask,CT / ultrasound only (no tissue outline),N/A,N/A,N/A,No tissue mask,N/A,Out of scope

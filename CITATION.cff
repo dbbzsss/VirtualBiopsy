@@ -1,13 +1,17 @@
 cff-version: 1.2.0
 message: "If you use VirtualBiopsy in your research, please cite it using the metadata below."
-title: "VirtualBiopsy: Geometry-only multi-core spatial sampling optimization and biomarker robustness auditing for spatial transcriptomics"
-version: 1.0.0
-date-released: "2026-12-20"
+title: "VirtualBiopsy: histology- and geometry-guided multi-core tissue sampling for molecular representativeness in spatial transcriptomics"
+version: 1.1.0
+date-released: "2026-12-26"
 license: MIT
 repository-code: "https://github.com/dbbzsss/VirtualBiopsy"
 authors:
-  - name: "VirtualBiopsy Authors"
-    alias: "dbbzsss"
+  - given-names: "Tianjian"
+    family-names: "Ding"
+  - given-names: "Zhe"
+    family-names: "Qin"
+  - given-names: "Xiaohan"
+    family-names: "Qu"
 keywords:
   - spatial transcriptomics
   - Visium

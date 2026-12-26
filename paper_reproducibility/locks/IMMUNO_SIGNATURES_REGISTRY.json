@@ -1,0 +1,113 @@
+{
+  "signatures": {
+    "GEP_18_AYERS": {
+      "cancers": ["ALL"],
+      "reference": "Ayers et al., J. Clin. Invest. 2017",
+      "description": "T-cell-inflamed 18-gene expression profile (pembrolizumab companion biomarker)",
+      "weights": {
+        "CCL5": 0.05555555555555555,
+        "CD27": 0.05555555555555555,
+        "CD274": 0.05555555555555555,
+        "CD276": 0.05555555555555555,
+        "CD8A": 0.05555555555555555,
+        "CMKLR1": 0.05555555555555555,
+        "CXCL9": 0.05555555555555555,
+        "CXCR6": 0.05555555555555555,
+        "HLA-DQA1": 0.05555555555555555,
+        "HLA-DRB1": 0.05555555555555555,
+        "HLA-E": 0.05555555555555555,
+        "IDO1": 0.05555555555555555,
+        "LAG3": 0.05555555555555555,
+        "NKG7": 0.05555555555555555,
+        "PDCD1LG2": 0.05555555555555555,
+        "PSMB10": 0.05555555555555555,
+        "STAT1": 0.05555555555555555,
+        "TIGIT": 0.05555555555555555
+      }
+    },
+    "IFNG_6_AYERS": {
+      "cancers": ["ALL"],
+      "reference": "Ayers et al., J. Clin. Invest. 2017",
+      "description": "6-gene interferon-gamma signature",
+      "weights": {
+        "IDO1": 0.16666666666666666,
+        "CXCL10": 0.16666666666666666,
+        "CXCL9": 0.16666666666666666,
+        "HLA-DRA": 0.16666666666666666,
+        "STAT1": 0.16666666666666666,
+        "IFNG": 0.16666666666666666
+      }
+    },
+    "CYT_2_ROONEY": {
+      "cancers": ["ALL"],
+      "reference": "Rooney et al., Cell 2015",
+      "description": "Cytolytic activity (GZMA, PRF1)",
+      "weights": {
+        "GZMA": 0.5,
+        "PRF1": 0.5
+      }
+    },
+    "CS_POLARITY_BILL": {
+      "cancers": ["ALL"],
+      "reference": "Bill et al., Science 2023",
+      "description": "CXCL9:SPP1 macrophage polarity axis",
+      "weights": {
+        "CXCL9": 1.0,
+        "SPP1": -1.0
+      }
+    },
+    "STROMAL_TGFB_6": {
+      "cancers": ["ALL"],
+      "reference": "Mariathasan et al., Nature 2018",
+      "description": "CAF / TGF-beta stromal immune-exclusion axis",
+      "weights": {
+        "POSTN": 0.16666666666666666,
+        "FAP": 0.16666666666666666,
+        "COL1A1": 0.16666666666666666,
+        "TGFB1": 0.16666666666666666,
+        "FN1": 0.16666666666666666,
+        "ACTA2": 0.16666666666666666
+      }
+    },
+    "PDL1_CD274": {
+      "cancers": ["ALL"],
+      "reference": "Topalian et al., NEJM 2012",
+      "description": "Single-gene PD-L1 (CD274) transcript level",
+      "weights": {
+        "CD274": 1.0
+      }
+    }
+  },
+  "union_genes": [
+    "ACTA2",
+    "CCL5",
+    "CD27",
+    "CD274",
+    "CD276",
+    "CD8A",
+    "CMKLR1",
+    "COL1A1",
+    "CXCL10",
+    "CXCL9",
+    "CXCR6",
+    "FAP",
+    "FN1",
+    "GZMA",
+    "HLA-DQA1",
+    "HLA-DRB1",
+    "HLA-DRA",
+    "HLA-E",
+    "IDO1",
+    "IFNG",
+    "LAG3",
+    "NKG7",
+    "PDCD1LG2",
+    "POSTN",
+    "PRF1",
+    "PSMB10",
+    "SPP1",
+    "STAT1",
+    "TGFB1",
+    "TIGIT"
+  ]
+}
